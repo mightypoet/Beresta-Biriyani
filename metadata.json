@@ -1,0 +1,6 @@
+{
+  "name": "Beresta Biriyani",
+  "description": "Premium mobile-first restaurant landing page for Beresta Biriyani.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
