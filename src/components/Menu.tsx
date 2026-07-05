@@ -54,9 +54,14 @@ export function Menu() {
                 
                 <div className="flex items-center justify-between mt-auto">
                   <span className="text-primary font-bold text-lg">{item.price}</span>
-                  <button className="text-[10px] font-bold uppercase border-b border-accent text-primary flex items-center gap-1 hover:text-accent transition-colors pb-0.5">
+                  <a 
+                    href={`https://wa.me/6289582145?text=${encodeURIComponent(`Hi Beresta Biriyani! I would like to order the ${item.name} for ₹${item.price.replace('₹', '')}. Please let me know the delivery details for my location: `)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[10px] font-bold uppercase border-b border-accent text-primary flex items-center gap-1 hover:text-accent transition-colors pb-0.5"
+                  >
                     Order Now
-                  </button>
+                  </a>
                 </div>
               </div>
             </motion.div>

@@ -10,7 +10,7 @@ export function Hero() {
   ];
 
   return (
-    <section id="home" className="relative min-h-[100svh] flex items-center pb-20 pt-32 lg:pt-0">
+    <section id="home" className="relative min-h-[100svh] flex items-center pb-20 pt-32">
       {/* Background Image with Overlays */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -83,7 +83,7 @@ export function Hero() {
             >
                <div className="glass-dark p-3 rounded-xl shadow-xl border border-accent/20">
                  <img 
-                    src="https://images.unsplash.com/photo-1603894584373-5ac82b2aa39f?w=500&auto=format&fit=crop&q=80" 
+                    src="https://i.ytimg.com/vi/4O-ebkXX0X4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBedlI2JA6ojVX12SA4OiOAqoLdEQ" 
                     alt="Mutton Do Piyaza" 
                     className="w-full h-48 object-cover rounded-lg" 
                  />
@@ -102,13 +102,13 @@ export function Hero() {
             >
                <div className="bg-surface p-4 rounded-xl shadow-xl border border-accent/10">
                  <img 
-                    src="https://images.unsplash.com/photo-1599487405270-8153cba39d09?w=500&auto=format&fit=crop&q=80" 
-                    alt="Kebabs" 
+                    src="https://i.ytimg.com/vi/u5yuSYpIjbQ/maxresdefault.jpg" 
+                    alt="Chicken Bhuna Khichuri" 
                     className="w-full h-48 object-cover rounded-lg" 
                  />
                  <div className="mt-4 flex flex-col">
                    <span className="text-[10px] text-accent font-bold uppercase tracking-widest mb-1">Classic</span>
-                   <h3 className="text-primary font-playfair text-xl font-bold">Charcoal Kebabs</h3>
+                   <h3 className="text-primary font-playfair text-xl font-bold">Chicken Bhuna Khichuri</h3>
                  </div>
                </div>
             </motion.div>

@@ -38,7 +38,7 @@ export function Reviews() {
                 ))}
               </div>
               
-              <p className="text-charcoal/80 mb-8 italic relative z-10 leading-relaxed text-sm md:text-base min-h-[80px]">
+              <p className="text-black mb-8 italic relative z-10 leading-relaxed text-sm md:text-base min-h-[80px]">
                 "{review.text}"
               </p>
               

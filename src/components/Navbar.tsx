@@ -34,9 +34,15 @@ export function Navbar() {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 maroon-gradient rounded-sm rotate-45 flex items-center justify-center border-2 border-accent shadow-sm">
-              <span className="text-accent font-bold -rotate-45 text-xl font-playfair">B</span>
-            </div>
+            <img 
+              src="/logo.png" 
+              alt="Beresta Logo" 
+              className="w-12 h-12 object-contain rounded-full shadow-md border border-accent/30"
+              onError={(e) => {
+                // Fallback to SVG if logo.png is not uploaded yet
+                (e.target as HTMLImageElement).src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%235A0F1D' rx='50'/%3E%3Ccircle cx='50' cy='50' r='45' fill='none' stroke='%23D4AF37' stroke-width='2' stroke-dasharray='2 4'/%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%23D4AF37' stroke-width='1'/%3E%3Ctext x='50' y='65' font-family='Georgia, serif' font-size='40' fill='%23D4AF37' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E";
+              }}
+            />
             <div className="flex flex-col items-start">
               <span className={`text-xl font-bold tracking-tight font-playfair ${isScrolled ? 'text-primary' : 'text-white'}`}>
                 BERESTA <span className="text-accent">BIRIYANI</span>

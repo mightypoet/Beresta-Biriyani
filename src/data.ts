@@ -4,7 +4,7 @@ export const MENU_ITEMS = [
     name: 'Authentic Mutton Kacchi Biriyani',
     description: 'Premium slow-cooked mutton layered with aromatic basmati rice.',
     price: '₹450',
-    image: 'https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
     badge: 'Bestseller'
   },
   {
@@ -12,28 +12,28 @@ export const MENU_ITEMS = [
     name: 'Authentic Chicken Kacchi Biriyani',
     description: 'Juicy chicken marinated overnight and cooked with fragrant rice.',
     price: '₹350',
-    image: 'https://images.unsplash.com/photo-1589302168068-964664d93cb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 'afgani-chicken',
     name: 'Afgani Chicken Malai Curry',
     description: 'Creamy, rich, smoky and flavorful tender chicken.',
     price: '₹380',
-    image: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBEjv1SELq9OhuMlGTv-Z0Uel633gXN7EnmtR0zEJehA&s=10'
   },
   {
     id: 'mutton-do-piyaza',
     name: 'Mutton Do Piyaza',
     description: 'Tender mutton cooked with caramelized onions and robust spices.',
     price: '₹420',
-    image: 'https://images.unsplash.com/photo-1603894584373-5ac82b2aa39f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    image: 'https://i.ytimg.com/vi/4O-ebkXX0X4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBedlI2JA6ojVX12SA4OiOAqoLdEQ'
   },
   {
-    id: 'chicken-kebabs',
-    name: 'Chicken Charcoal Kebabs',
-    description: 'Charcoal grilled perfection, marinated overnight.',
-    price: '₹280',
-    image: 'https://images.unsplash.com/photo-1599487405270-8153cba39d09?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'
+    id: 'chicken-bhuna-khichuri',
+    name: 'Chicken Bhuna Khichuri',
+    description: 'Flavorful and comforting chicken bhuna khichuri, cooked to perfection.',
+    price: '₹170',
+    image: 'https://i.ytimg.com/vi/u5yuSYpIjbQ/maxresdefault.jpg'
   },
   {
     id: 'seekh-kebabs',
@@ -69,10 +69,10 @@ export const REVIEWS = [
 ];
 
 export const GALLERY = [
-  "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1563379091339-03b2184f4f03?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1599487405270-8153cba39d09?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1589302168068-964664d93cb0?auto=format&fit=crop&w=800&q=80",
-  "https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?auto=format&fit=crop&w=800&q=80"
+  "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80",
+  "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+  "https://biryanibowlwa.com/wp-content/uploads/2021/05/about-biryani-bowl-redmond.jpg",
+  "https://i.ytimg.com/vi/u5yuSYpIjbQ/maxresdefault.jpg",
+  "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80",
+  "https://i.ytimg.com/vi/4O-ebkXX0X4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBedlI2JA6ojVX12SA4OiOAqoLdEQ"
 ];

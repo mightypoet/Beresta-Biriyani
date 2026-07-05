@@ -52,9 +52,14 @@ export function Gallery() {
         </div>
 
         <div className="mt-12 text-center">
-          <button className="bg-transparent text-primary font-bold py-3 px-8 border border-primary hover:bg-primary hover:text-white transition-colors uppercase tracking-widest text-sm">
+          <a 
+            href="https://www.instagram.com/berestabiriyani/" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="inline-block bg-transparent text-primary font-bold py-3 px-8 border border-primary hover:bg-primary hover:text-white transition-colors uppercase tracking-widest text-sm"
+          >
             View Instagram
-          </button>
+          </a>
         </div>
 
       </div>

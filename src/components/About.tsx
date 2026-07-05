@@ -26,8 +26,8 @@ export function About() {
           >
             <div className="relative z-10 border-8 border-white shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?auto=format&fit=crop&w=800&q=80" 
-                alt="Chef preparing royal dish" 
+                src="https://biryanibowlwa.com/wp-content/uploads/2021/05/about-biryani-bowl-redmond.jpg" 
+                alt="About Beresta Biriyani" 
                 className="w-full h-[500px] object-cover"
               />
             </div>

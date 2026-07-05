@@ -56,7 +56,7 @@ export function Contact() {
                     </div>
                     <div>
                       <h5 className="font-bold text-lg mb-1">Phone Number</h5>
-                      <p className="text-white/70 text-sm mb-1">+91 98765 43210</p>
+                      <p className="text-white/70 text-sm mb-1">+91 62895 82145</p>
                       <p className="text-white/70 text-sm">+91 12345 67890 (Delivery)</p>
                     </div>
                   </div>
@@ -101,7 +101,7 @@ export function Contact() {
             {/* Simple static map placeholder as embedding actual dynamic map requires API key which isn't provided */}
             <div className="absolute inset-0 bg-gray-200">
                <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117925.32452288005!2d88.26495147585097!3d22.535406085523098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02772ce401daff%3A0xc6cb51724cc6ee02!2sKolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1719600000000!5m2!1sen!2sin" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3682.434440058451!2d88.3968511!3d22.620456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89dcce5f19a55%3A0xc6ea4b6a140c9c80!2sBeresta%20Biryani!5e0!3m2!1sen!2sus!4v1719600000000!5m2!1sen!2sus" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0, filter: 'grayscale(0.5)' }} 
